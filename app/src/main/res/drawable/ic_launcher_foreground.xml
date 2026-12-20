@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Shield outline + terminal prompt + key motif -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,22L30,31v19c0,16.5 10.2,31.9 24,36c13.8,-4.1 24,-19.5 24,-36V31L54,22zM54,79.6c-10.5,-3.6 -18,-15.5 -18,-29.6V35.2l18,-6.7l18,6.7V50C72,64.1 64.5,76 54,79.6z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M43,47l7,6l-7,6l2.5,2.5l9.5,-8.5l-9.5,-8.5zM56,59h11v3.5h-11z" />
+</vector>

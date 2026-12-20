@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ADB Guard</string>
+    <string name="tile_label">无线 ADB</string>
+    <string name="notification_channel_name">无线 ADB 网关状态</string>
+    <string name="notification_channel_desc">显示无线 ADB 代理监听状态与当前在线设备数</string>
+</resources>
